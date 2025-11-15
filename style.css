@@ -1,0 +1,32 @@
+.header
+{
+    color:#4B0082;
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    text-align: center;
+}
+.h2
+{
+    color:#FF8C00;
+    font-family:  'Arial', sans-serif;
+    font-size: 24px;
+    text-align: center;
+}
+.p
+{
+    color:#006400;
+    background-color:#FFFACD ;
+    font-family: 'Verdana', sans-serif;
+    font-size:  18px;
+    text-align: justify;
+    padding: 20px;
+}
+.citata
+{
+    color:#555;
+    background-color: #E6F7FF;
+    font-family: 'Times New Roman', serif;
+    font-size: 20px;
+    text-align: center;
+    padding: 15px;
+}
